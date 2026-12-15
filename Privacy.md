@@ -44,4 +44,4 @@ policy explains what the CPass extension for Chrome handles and where that data 
 
 ## Contact
 
-Questions about this policy: davidtpavn@gmail.com
+Questions about this policy: support@seaworthydev.com
